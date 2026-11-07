@@ -29,5 +29,12 @@
   "require-dev": {
     "symfony/framework-bundle": "@stable",
     "phpunit/phpunit": "@stable"
+  },
+  "config": {
+    "policy": {
+      "cooldown": {
+        "period": "5 days"
+      }
+    }
   }
 }
