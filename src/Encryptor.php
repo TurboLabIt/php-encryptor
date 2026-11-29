@@ -24,7 +24,7 @@ class Encryptor
     ];
 
 
-    public function __construct(string $secretKey)
+    public function __construct(#[\SensitiveParameter] string $secretKey)
     {
         if( $secretKey === '' ) {
             throw new EncryptionException("Encryptor requires a non-empty secret key");
