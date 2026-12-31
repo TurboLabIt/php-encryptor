@@ -23,7 +23,7 @@
   },
   "autoload-dev": {
     "psr-4": {
-      "TurboLabIt\\Encryptor\\Tests\\": "tests/"
+      "TurboLabIt\\Encryptor\\tests\\": "tests/"
     }
   },
   "require-dev": {

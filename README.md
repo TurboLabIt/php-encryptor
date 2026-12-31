@@ -28,8 +28,8 @@ class Property
     {
         $arrData = [
             "name"          => 'aabbcc',
-            "bookingToken"  => $this->bookingToken;
-        ]    
+            "bookingToken"  => $this->bookingToken
+        ];
 
         return $this->encryptor->encrypt($arrData);
     }
@@ -63,6 +63,6 @@ See: [services.yaml](https://github.com/TurboLabIt/php-encryptor/blob/main/confi
 ````bash
 git clone git@github.com:TurboLabIt/php-encryptor.git
 cd php-encryptor
-bash script/symfony-bundle-tester.sh
+bash scripts/symfony-bundle-tester.sh
 
 ````

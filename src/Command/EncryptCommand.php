@@ -17,10 +17,12 @@ class EncryptCommand extends Command
 
     public function __construct(protected Encryptor $encryptor) { parent::__construct(); }
 
+    #[\Override]
     protected function configure(): void
         { $this->addArgument(static::CLI_ARG_INPUT, InputArgument::REQUIRED, 'The string to encrypt'); }
 
 
+    #[\Override]
     protected function execute(InputInterface $input, OutputInterface $output): int
     {
         $io = new SymfonyStyle($input, $output);

@@ -18,6 +18,7 @@ class SuperSecureKeyTest extends TestCase
     private string $sandbox;
 
 
+    #[\Override]
     protected function setUp() : void
     {
         $this->sandbox = sys_get_temp_dir() . '/enc-key-' . bin2hex(random_bytes(6));
@@ -25,6 +26,7 @@ class SuperSecureKeyTest extends TestCase
     }
 
 
+    #[\Override]
     protected function tearDown() : void
     {
         $this->rrmdir($this->sandbox);
